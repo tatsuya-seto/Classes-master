@@ -21,6 +21,8 @@ public class RunMyZoo {
         Parrot par = new Parrot();
         par.fly();
         par.sing();
+        par.talk();
+        par.talk("Lalala");
     }
 }
 
