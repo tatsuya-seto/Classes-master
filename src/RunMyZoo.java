@@ -2,6 +2,20 @@ public class RunMyZoo {
     public static void main(String[] args) {
         System.out.println("Mx. Bradford's ZOOO!!!!!!!!!");
         RunMyZoo r = new RunMyZoo();
+
+        int[]numbers = {3,100,230,253,671,354,850,191,59,712};
+        int i = 0;
+        while (i < numbers.length-1){
+            int diff = Math.abs(numbers[i+1]-numbers[i]);
+            System.out.println("Difference between " + numbers[i] + " and " + numbers[i+1] + ":" + diff);
+
+            if (diff > 500){
+                System.out.println("Difference too big!");
+                break;
+            }
+
+            i++;
+        }
     }
     public RunMyZoo(){
         Elephant e = new Elephant();
@@ -23,6 +37,8 @@ public class RunMyZoo {
         par.sing();
         par.talk();
         par.talk("Lalala");
+
+
     }
 }
 
